@@ -1,0 +1,32 @@
+
+
+#grey{
+    padding: 4rem;
+    background-color: grey;
+    border: solid black;
+}
+#white{
+    padding: 4rem;
+    background-color: white;
+    border: solid black;
+}
+#blue{
+    padding: 4rem;
+    background-color: blue;
+    border: solid black;
+}
+#yellow{
+    padding: 4rem;
+    background-color: yellow;
+    border: solid black;
+    
+}
+#purple{
+    padding: 4rem;
+    background-color: purple;
+    border: solid black;
+}
+.b{
+    gap: 10px;
+    display: flex;
+}
