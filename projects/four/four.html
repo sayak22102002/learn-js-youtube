@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="four.css">
+</head>
+<body>
+    <div id="wrapper">
+        <h1>Number guessing game</h1>
+        <p>try and guess a random number between 1 and 100</p>
+        <p>YOu have 10 attempts to guess the right number</p>
+        <br>
+        <form action="" class="form">
+            <label for="" id="guess">Guess a numebr</label>
+            <input type="text" name="" id="guessfeild" class="guessfeild">
+            <input type="submit" value="submit guess" id="subt" class="subt">
+        </form>
+        <div class="result">
+            <p>previous guessed: <span class="guesses"></span></p>
+            <p>Guesses Remaining: <span class="lastresult">10</span></p>
+            <p class="loworhi"></p>
+        </div>
+    </div>
+    <button id="gameover"></button>
+    <script type="module" src="four.js"></script>
+</body>
+</html>

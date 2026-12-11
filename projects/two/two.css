@@ -1,0 +1,18 @@
+body{
+    background-color: grey;
+}
+button{
+    padding: 6px;
+    background-color: white;
+    border: solid black;
+    border-radius: 5px;
+    
+}
+#weight-guide{
+font: bold ;
+
+}
+#results{
+    font: white bold;
+
+}
