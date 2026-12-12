@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: black;
+        color: white;}
+        
+    </style>
+</head>
+<body>
+    <h1>event learning</h1>
+    <button id="stop">stop</button>
+</body>
+<script>
+    // setTimeout(function(){console.log("sayak");
+    // },2000)
+    const saySayak = function(){console.log("sayak")};
+   
+    setTimeout(saySayak, 2000);
+
+     const changetext = function(){
+        document.querySelector('h1').innerHTML="learning with chai"
+    };
+    const changeMe= setTimeout(changetext,5000);
+    document.querySelector('#stop').addEventListener('click', function(){
+        clearTimeout(changeMe)
+        console.log("Stopped");
+        
+    })
+
+
+</script>
+</html>
